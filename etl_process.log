@@ -1,0 +1,21 @@
+2025-12-29 19:53:50,048 - INFO - Starting data transformation
+2025-12-29 19:53:50,048 - INFO - Handling missing values
+2025-12-29 19:53:50,052 - INFO - Missing values per column:
+transaction_id      0
+sales_amount        1
+quantity            1
+product_category    0
+sale_date           0
+dtype: int64
+2025-12-29 19:53:50,055 - INFO - Missing values handled. New shape: (5, 5)
+2025-12-29 19:53:50,055 - INFO - Checking for duplicate transactions based on transaction_id
+2025-12-29 19:53:50,055 - INFO - Removed 1 duplicate rows. New shape: (4, 5)
+2025-12-29 19:53:50,055 - INFO - Standardizing date formats for columns: ['sale_date']
+2025-12-29 19:53:50,058 - WARNING - Unparseable date: 15/01/2023
+2025-12-29 19:53:50,058 - WARNING - Unparseable date: 2023/01/15
+2025-12-29 19:53:50,061 - INFO - Date formats standardized to YYYY-MM-DD
+2025-12-29 19:53:50,061 - INFO - Converting numeric columns: ['sales_amount', 'quantity']
+2025-12-29 19:53:50,062 - INFO - Numeric columns converted
+2025-12-29 19:53:50,062 - INFO - Cleaning string columns: ['product_category']
+2025-12-29 19:53:50,062 - INFO - String columns cleaned
+2025-12-29 19:53:50,063 - INFO - Data transformation completed. Final shape: (2, 5)
